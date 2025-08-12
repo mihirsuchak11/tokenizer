@@ -1,0 +1,23 @@
+{
+  "name": "tokenizer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A simple Node.js CLI tool to count and display GPT tokens using js-tiktoken.",
+  "author": "mihir.suchak11@gmail.com",
+  "license": "ISC",
+  "keywords": [
+    "nodejs",
+    "cli",
+    "tokenizer",
+    "gpt",
+    "tiktoken",
+    "openai"
+  ],
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "js-tiktoken": "^1.0.21"
+  }
+}
